@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Project Webify
 
-## Getting Started
+**Project Webify** adalah platform jasa pembuatan website profesional dan modern yang dirancang untuk membantu UMKM dan perusahaan beralih ke ranah digital. Website ini dibangun dengan teknologi terkini untuk memastikan performa cepat, keamanan terjamin, dan SEO friendly.
 
-First, run the development server:
+## 🚀 Fitur Utama
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Layanan Lengkap**: Menawarkan Jasa Pembuatan Website, UI/UX Design, dan SEO Optimization.
+- **Paket Harga Transparan**: Pilihan paket mulai dari Starter untuk UMKM hingga Custom untuk kebutuhan sistem yang kompleks.
+- **Showcase Portofolio**: Bagian khusus untuk menampilkan proyek-proyek yang telah dikerjakan.
+- **Desain Responsif & Modern**: Tampilan yang optimal di berbagai perangkat (Mobile, Tablet, Desktop).
+- **Animasi Interaktif**: Menggunakan Framer Motion untuk pengalaman pengguna yang lebih hidup.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Teknologi yang Digunakan
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Project ini dibangun menggunakan stack teknologi modern:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **[Next.js 16](https://nextjs.org/)** - Framework React untuk produksi.
+- **[React 19](https://react.dev/)** - Library JavaScript untuk membangun antarmuka pengguna.
+- **[Tailwind CSS 4](https://tailwindcss.com/)** - Framework CSS utility-first untuk styling cepat.
+- **[Framer Motion](https://www.framer.com/motion/)** - Library animasi untuk React.
+- **[Lucide React](https://lucide.dev/)** - Koleksi ikon yang konsisten dan ringan.
 
-## Learn More
+## 📂 Struktur Project
 
-To learn more about Next.js, take a look at the following resources:
+- `app/`: Berisi routing halaman utama (`page.tsx`) dan layout global.
+- `components/`: Komponen UI modular seperti Navbar, Hero, Services, Pricing, dll.
+- `constants/`: Menyimpan data statis seperti menu navigasi, daftar harga, dan data portofolio (`landing-data.ts`).
+- `public/`: Aset statis seperti gambar dan ikon.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🏁 Memulai Development
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Ikuti langkah-langkah berikut untuk menjalankan project di local machine Anda:
 
-## Deploy on Vercel
+1. **Clone repository ini:**
+   ```bash
+   git clone https://github.com/RizalRio/mq-nextjs-projectwebify.git
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+2. **Install dependencies:**
+   ```bash
+   npm install
+   # atau
+   yarn install
+   # atau
+   pnpm install
+   # atau
+   bun install
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+3. **Jalankan development server:**
+   ```bash
+   npm run dev
+   # atau
+   yarn dev
+   # atau
+   pnpm dev
+   # atau
+   bun dev
+   ```
+
+4. **Buka browser:**
+   Akses [http://localhost:3000](http://localhost:3000) untuk melihat hasilnya.
+
+## 📝 Author
+
+Project ini dibuat oleh **[Rizal Rio](https://github.com/RizalRio)**.
