@@ -1,26 +1,40 @@
 @import "tailwindcss";
 
+/* --- 1. SETTING WARNA GLOBAL (Hardcode Dark Mode) --- */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Background: Slate 950 (Hitam Kebiruan Deep) */
+  --background: #020617;
+
+  /* Text: Slate 300 (Abu Terang biar nyaman dibaca) */
+  --foreground: #cbd5e1;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* --- 2. APPLY KE BODY --- */
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Arial, Helvetica, sans-serif; /* Fallback font */
+
+  /* Wajib: Antialiased bikin font tipis terlihat tajam di background gelap */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* --- 3. SCROLLBAR CUSTOM (Opsional: Biar scrollbar gak putih jelek) --- */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b; /* Slate 800 */
+  border-radius: 5px;
+  border: 2px solid var(--background); /* Efek padding */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155; /* Slate 700 */
 }
